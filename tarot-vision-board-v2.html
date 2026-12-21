@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Tarot del Vision Board 2027 ✨</title>
+<meta name="theme-color" content="#1a0b2e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔮</text></svg>">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{--bg:#1a0b2e;--gold:#f5c96a;--pink:#ff7eb6;--txt:#f7eefe;--muted:#c4b2dc}
+html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--txt);min-height:100vh;
+background:radial-gradient(circle at 20% 0%,#4b1d6e 0%,transparent 50%),radial-gradient(circle at 90% 100%,#6b1a4a 0%,transparent 50%),var(--bg);background-attachment:fixed;overflow-x:hidden}
+.stars{position:fixed;inset:0;pointer-events:none;z-index:0}
+.star{position:absolute;background:#fff;border-radius:50%;animation:tw 3s infinite ease-in-out}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+main{position:relative;z-index:1;max-width:560px;margin:0 auto;padding:calc(24px + env(safe-area-inset-top)) 16px calc(50px + env(safe-area-inset-bottom))}
+h1{font-family:Georgia,serif;text-align:center;font-size:1.9rem;line-height:1.15;background:linear-gradient(90deg,var(--gold),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{text-align:center;color:var(--muted);margin:8px 0 22px;font-size:.95rem}
+.panel{background:rgba(42,20,80,.78);border:1px solid rgba(245,201,106,.25);border-radius:20px;padding:18px;margin-bottom:16px}
+.step{font-size:.72rem;letter-spacing:.15em;color:var(--gold);text-transform:uppercase;margin-bottom:10px;font-weight:700}
+label.t{display:block;font-weight:600;margin-bottom:8px}
+input[type=text],input[type=date]{width:100%;padding:14px;border-radius:12px;border:1px solid #6b4f96;background:#1d0e36;color:var(--txt);font-size:16px;font-family:inherit;min-height:50px}
+input[type=date]{color-scheme:dark}
+input:focus{outline:2px solid var(--pink)}
+.names{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.chip{border:1px solid #6b4f96;background:transparent;color:var(--txt);padding:9px 13px;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;font-family:inherit}
+.chip.on{background:linear-gradient(90deg,var(--pink),#b06bff);border-color:transparent;color:#fff}
+.up{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.drop{display:flex;flex-direction:column;align-items:center;justify-content:center;border:2px dashed #8a6bb8;border-radius:16px;padding:16px 8px;text-align:center;cursor:pointer;color:var(--muted);font-size:.78rem;min-height:150px;position:relative;overflow:hidden}
+.drop .ic{font-size:1.9rem}
+.drop b{color:var(--txt);display:block;font-size:.92rem;margin:6px 0 2px}
+.drop input{position:absolute;opacity:0;width:1px;height:1px}
+.drop img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
+.drop.has img{display:block}
+.drop.has::after{content:"✓ Cambiar";position:absolute;bottom:6px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.6);color:#fff;font-size:.72rem;padding:4px 10px;border-radius:99px}
+.hint{font-size:.8rem;color:var(--muted);margin-top:8px;line-height:1.4}
+.btn{width:100%;padding:17px;border:0;border-radius:14px;font-size:1.08rem;font-weight:700;cursor:pointer;color:#2a1450;font-family:inherit;
+background:linear-gradient(90deg,var(--gold),#ffb3d1);box-shadow:0 6px 24px rgba(255,126,182,.35)}
+.btn:disabled{opacity:.4;cursor:not-allowed;box-shadow:none}
+.btn.sec{background:transparent;color:var(--txt);border:1px solid #8a6bb8;box-shadow:none;margin-top:10px;font-size:1rem}
+#err{color:#ff9db5;font-size:.88rem;margin-top:10px;text-align:center;min-height:1.2em}
+#loading{display:none;text-align:center;padding:60px 0}
+.ball{font-size:4.2rem;animation:fl 1.6s infinite ease-in-out}
+@keyframes fl{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-12px) scale(1.06)}}
+#loadtxt{margin-top:14px;color:var(--gold);font-family:Georgia,serif;font-style:italic}
+#result{display:none}
+.hello{text-align:center;font-family:Georgia,serif;font-size:1.45rem;margin-bottom:12px}
+#portrait{display:block;width:72%;max-width:300px;margin:0 auto 14px;border-radius:14px;box-shadow:0 10px 40px rgba(245,201,106,.35)}
+.astro{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.x{background:#1d0e36;border-radius:12px;padding:11px;text-align:center}
+.x small{display:block;color:var(--muted);font-size:.68rem;text-transform:uppercase;letter-spacing:.08em}
+.x b{display:block;margin-top:4px;font-size:1rem;color:var(--gold)}
+.x.full{grid-column:1/-1}
+.aura{display:flex;align-items:center;gap:12px;margin-top:12px}
+.sw{display:flex;gap:4px;flex-shrink:0}.sw span{width:26px;height:26px;border-radius:50%;border:2px solid rgba(255,255,255,.3)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:8px 0 6px}
+.c{perspective:900px;aspect-ratio:2/3.3;cursor:pointer;background:none;border:0;padding:0;font-family:inherit}
+.ci{position:relative;width:100%;height:100%;transition:transform .9s cubic-bezier(.3,1.4,.5,1);transform-style:preserve-3d}
+.c.flip .ci{transform:rotateY(180deg)}
+.f,.b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6px;text-align:center}
+.b{background:repeating-linear-gradient(45deg,#3a1a6a 0 8px,#2a1450 8px 16px);border:2px solid var(--gold);font-size:2rem;animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 18px rgba(245,201,106,.6)}}
+.f{transform:rotateY(180deg);background:linear-gradient(160deg,#fff6e3,#ffd9ea);color:#3a1a52;border:2px solid var(--gold)}
+.f .e{font-size:2rem}.f .n{font-family:Georgia,serif;font-weight:700;font-size:.8rem;margin-top:6px;line-height:1.15}
+.f .p{font-size:.56rem;letter-spacing:.1em;text-transform:uppercase;color:#a0407a;margin-bottom:6px}
+.tap{text-align:center;font-size:.82rem;color:var(--muted)}
+.rd{border-left:3px solid var(--pink);padding:4px 0 4px 12px;margin:16px 0}
+.rd h3{font-family:Georgia,serif;color:var(--gold);font-size:1.02rem;margin-bottom:6px}
+.rd p{line-height:1.6;font-size:.95rem}
+.rd p+p{margin-top:8px}
+.rd .tip{color:#ffd1e6;font-style:italic}
+.long p{line-height:1.65;font-size:.96rem;margin-bottom:12px}
+.mantra{font-family:Georgia,serif;font-style:italic;text-align:center;font-size:1.2rem;margin:14px 0 4px;color:#ffd1e6}
+.hide{display:none}
+.foot{text-align:center;font-size:.72rem;color:var(--muted);margin-top:24px;line-height:1.5}
+@media (max-width:370px){h1{font-size:1.55rem}.f .n{font-size:.68rem}.f .e{font-size:1.5rem}.up{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div>
+<main>
+  <h1>🔮 Tarot del<br>Vision Board 2027</h1>
+  <p class="sub">Tu tablero + tu fecha de nacimiento + tus cartas = tu 2027 ✨</p>
+
+  <section id="form">
+    <div class="panel">
+      <div class="step">Paso 1 · ¿Quién consulta?</div>
+      <input type="text" id="name" placeholder="Escribe tu nombre" maxlength="30" autocomplete="off" aria-label="Tu nombre">
+      <div class="names" id="nameChips"></div>
+    </div>
+    <div class="panel">
+      <div class="step">Paso 2 · Tu fecha de nacimiento</div>
+      <input type="date" id="bday" min="1950-01-01" max="2015-12-31" aria-label="Fecha de nacimiento">
+      <p class="hint">Con esto calculamos tu signo, elemento, número de vida y animal chino 🌙</p>
+    </div>
+    <div class="panel">
+      <div class="step">Paso 3 · Tus fotos</div>
+      <div class="up">
+        <label class="drop" id="dropB"><span class="ic">🖼️</span><b>Tu vision board</b>Obligatoria<input type="file" id="fileB" accept="image/*"><img alt=""></label>
+        <label class="drop" id="dropS"><span class="ic">🤳</span><b>Tu selfie</b>Opcional: te convierte en carta de tarot<input type="file" id="fileS" accept="image/*"><img alt=""></label>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="step">Paso 4 · ¿Qué pegaste en tu tablero?</div>
+      <div class="names" id="themeChips"></div>
+      <p class="hint">Marca todos los temas que tengas. Mientras más marques, más certera es la lectura 😉</p>
+    </div>
+    <button class="btn" id="go" type="button" disabled>Revelar mi destino ✨</button>
+    <div id="err" aria-live="polite"></div>
+  </section>
+
+  <section id="loading" aria-live="polite"><div class="ball">🔮</div><p id="loadtxt">Barajando las cartas...</p></section>
+
+  <section id="result">
+    <div class="panel">
+      <p class="hello" id="hello"></p>
+      <canvas id="portrait" width="600" height="990" aria-label="Tu carta de tarot personal"></canvas>
+      <div class="astro" id="astro"></div>
+      <div class="aura"><div class="sw" id="sw"></div><p id="auraTxt" style="font-size:.9rem;line-height:1.45"></p></div>
+    </div>
+    <div class="panel">
+      <div class="step">Tus 3 cartas</div>
+      <div class="cards" id="cards"></div>
+      <p class="tap" id="tap">Toca cada carta para darla vuelta 👆</p>
+      <div id="reading" style="display:flex;flex-direction:column"></div>
+    </div>
+    <div class="panel hide long" id="longPanel">
+      <div class="step">Tu lectura completa</div>
+      <div id="longTxt"></div>
+    </div>
+    <div class="panel hide" id="extrasPanel">
+      <div class="step">Tu 2027 en datos</div>
+      <div class="astro" id="extras"></div>
+      <p class="mantra" id="mantra"></p>
+    </div>
+    <div class="hide" id="actions">
+      <button class="btn" id="dl" type="button">📲 Guardar para historia de IG</button>
+      <button class="btn sec hide" id="share" type="button">Compartir con las amigas 💌</button>
+      <button class="btn sec" id="again" type="button">Otra amiga quiere consultar 🔁</button>
+    </div>
+  </section>
+  <p class="foot">Hecho con amor para ISI · VALEM · VALEG · BARBI · LOLA · ELI · CONI · MAI<br>Tus fotos no salen de tu celular · Tarot de juego: el destino lo escriben ustedes 💖</p>
+</main>
+
+<script>
+(()=>{
+const FRIENDS=["Isi","ValeM","ValeG","Barbi","Lola","Eli","Coni","Mai"];
+const THEMES=[["romance","💘 Amor"],["amistad","👯‍♀️ Amigas"],["fiesta","🪩 Fiesta"],["wellness","🧘‍♀️ Wellness"],["trabajo","💼 Trabajo"],["plata","💸 Plata"],["viajes","✈️ Viajes"],["mascotas","🐶 Mascotas"],["fitness","💪 Fitness"],["belleza","💅 Belleza"],["casa","🏡 Casa"],["frases","💌 Frases"]];
+const POS=["Tu energía hoy","Lo que se está moviendo","Lo que llega en 2027"];
+const ROMAN=["I","II","III","IV","V","VI","VII","VIII","IX","X","XI","XII","XIII","XIV","XV"];
+const CARDS={
+romance:{e:"💘",n:"La Enamorada",t:[["Tu corazón está más abierto de lo que admites. Te estás tratando con cariño y eso se nota en cómo miras la vida.","Estás en un momento tierno: tienes ganas de querer bonito y de que te quieran igual, sin juegos ni dramas."],["Alguien (o algo) te está haciendo sonreír al celular más de la cuenta. Ojo con eso 👀","Se están ordenando tus prioridades en el amor: lo que no suma, se va solito, y lo que vale la pena se queda."],["El amor llega sin forzarlo: una cita inesperada, una relación que se afianza o un amor propio a otro nivel. Las tres opciones son igual de buenas.","2027 te trae un romance de película, pero con guion tuyo: más presencia, más detalles y mucha complicidad."]],c:["Di lo que sientes sin miedo: este año la honestidad es tu mejor perfume.","Agenda citas contigo misma: un café sola también es romance.","No te conformes con migajas. Tú mereces la torta completa 🍰"]},
+amistad:{e:"👯‍♀️",n:"El Aquelarre",t:[["Tu poder viene de tu gente. Hoy estás rodeada de las amigas correctas, y lo sabes.","Estás en tu era de amigas: las conversaciones largas y las risas sin sentido te están recargando."],["Se viene un plan grupal que se va a transformar en tradición.","Hay un chat que se va a prender con una idea loca. Dile que sí antes de pensarlo dos veces."],["2027 trae un viaje o un panorama con las amigas que va a quedar en la historia del grupo.","Este año el grupo se vuelve más unido que nunca: celebraciones, apoyo y alguna anécdota que se va a contar por años."]],c:["Organiza tú el próximo panorama: las cartas dicen que te va a salir perfecto.","Manda ese audio de 4 minutos. Tus amigas lo necesitan tanto como tú.","Celebra los logros de las demás como propios; el universo devuelve el doble."]},
+fiesta:{e:"🪩",n:"La Bola Disco",t:[["Tienes ganas de brillar y de soltarte. Permiso concedido.","Tu energía está social y magnética: donde llegas, se arma."],["Hay un evento en el horizonte donde vas a ser la protagonista.","Se viene una invitación que al principio te va a dar lata, pero termina siendo la mejor noche del año."],["Muchas celebraciones: cumpleaños, logros y una noche que nadie va a olvidar (ni las fotos).","2027 te tiene en la pista: matrimonios, cumpleaños y celebraciones con motivo propio."]],c:["Ten siempre un outfit de emergencia listo: la fiesta te va a encontrar.","Baila como si nadie grabara (aunque alguien siempre graba).","Celebra los logros chicos también; este año se trata de festejar más."]},
+wellness:{e:"🌙",n:"La Luna Zen",t:[["Tu cuerpo te está pidiendo pausa y lo estás escuchando. Bien ahí.","Estás buscando calma, y eso no es flojera: es sabiduría."],["Estás armando rutinas que te devuelven la paz, de a poquito pero firme.","Algo que te pesaba se está soltando. Respira, que viene liviano."],["Llega un año más liviano: mejor sueño, menos estrés y una versión tuya más en paz.","2027 es tu año de autocuidado en serio: límites sanos, rituales bonitos y mente tranquila."]],c:["Regálate 10 minutos al día sin celular. Ahí aparecen las respuestas.","Dile que no a lo que te quita energía, sin culpa.","Arma tu ritual de domingo: tina, mascarilla o paseo. Innegociable."]},
+trabajo:{e:"👑",n:"La Jefa",t:[["Tienes más talento del que te crees. Las cartas lo confirman.","Estás en modo foco: tus ideas están más claras que nunca."],["Hay una oportunidad cocinándose a fuego lento: un proyecto, un ascenso o un cambio.","Alguien importante se está fijando en tu trabajo, aunque todavía no te lo diga."],["2027 te pone en el lugar donde te van a ver brillar. Prepárate para decir que sí.","Este año das un salto profesional: más responsabilidades, más reconocimiento y más seguridad en ti."]],c:["Pide lo que vales. La que no pregunta, no recibe.","Anota tus logros cada mes; vas a necesitar esa lista.","Rodéate de mujeres que te empujen hacia arriba."]},
+plata:{e:"💰",n:"La Abundancia",t:[["Estás aprendiendo a valorarte, y eso se refleja en tu billetera.","Tu relación con la plata está madurando: menos impulso, más intención."],["Se abre una nueva fuente de ingresos o un buen hábito de ahorro.","Un gasto que te preocupaba se resuelve mejor de lo que pensabas."],["Llega la plata para ese gusto que vienes postergando. Y sin culpa.","2027 trae estabilidad y un ahorro que te permite cumplir un sueño grande."]],c:["Ponle nombre a tu ahorro: «Viaje 2027» motiva más que «ahorro».","Invierte en ti: cursos, salud y experiencias rinden más que cualquier cosa.","Agradece cada peso que llega; la abundancia ama a las agradecidas."]},
+viajes:{e:"✈️",n:"La Viajera",t:[["Tu alma está pidiendo pasaporte y otros paisajes.","Estás en modo aventura: tienes ganas de moverte, conocer y desconectar."],["Una conversación casual se va a convertir en un pasaje comprado.","Hay un destino dando vueltas en tu cabeza. No es casualidad: es una señal."],["2027 tiene sello en tu pasaporte: playa, ciudad nueva o un destino soñado.","Este año viajas más de lo que planeaste, y uno de esos viajes te cambia la mirada."]],c:["Abre hoy una alerta de pasajes. El universo necesita una ayudita.","Viaja liviana: en la maleta y en la mente.","Di que sí al viaje improvisado; ese va a ser el mejor."]},
+mascotas:{e:"🐾",n:"El Guardián Peludo",t:[["Tienes un corazón enorme y los peluditos lo saben.","Tu energía es cálida y protectora, como la de un buen hogar."],["Hay compañía de cuatro patas involucrada en tus mejores momentos.","Un peludito te va a enseñar algo sobre paciencia y amor incondicional."],["Llega más amor peludo a tu vida: adopción, sobrino perruno o gato prestado.","2027 se llena de colas moviéndose y ronroneos: tu casa va a tener más vida."]],c:["Los paseos al aire libre son tu terapia: no te los saltes.","Comparte tu amor con un animal que lo necesite este año.","Aprende de tu mascota: duerme siesta sin culpa."]},
+fitness:{e:"💪",n:"La Fuerza",t:[["Tienes una disciplina silenciosa que pocas ven. Hoy las cartas sí la ven.","Tu cuerpo es tu aliado y lo estás empezando a tratar como tal."],["Tu cuerpo está respondiendo y te vas a sentir más fuerte cada semana.","Encuentras el deporte o la rutina que sí te gusta, y ahí todo cambia."],["2027 es el año de tu mejor energía: una meta deportiva cumplida y rutinas que sí se quedan.","Este año te vas a sorprender con lo que tu cuerpo puede lograr."]],c:["Constancia mata intensidad: poquito, pero siempre.","Inscríbete en una corrida o clase con alguna amiga; juntas cuesta menos.","Celebra lo que tu cuerpo hace, no solo cómo se ve."]},
+belleza:{e:"✨",n:"La Estrella",t:[["Brillas, y la gente lo nota (aunque tú no tanto).","Estás conectando con tu estilo propio, sin copiar a nadie."],["Un cambio de look o de estilo te va a hacer sentir otra.","Te estás atreviendo con colores y formas nuevas. Síguele."],["Llega tu era main character: segura, regia y con outfits impecables.","2027 te trae seguridad en ti misma: tu mejor accesorio va a ser tu confianza."]],c:["Usa lo bonito que guardas «para una ocasión especial». La ocasión es hoy.","Sácate más fotos: vas a querer recordar esta versión tuya.","Invierte en una prenda que te haga sentir poderosa."]},
+casa:{e:"🏡",n:"El Nido",t:[["Estás buscando un espacio que se sienta 100% tuyo.","Tu hogar es tu refugio y lo estás cuidando con cariño."],["Se mueven cosas en tu hogar: orden, cambio o una pieza que por fin decoras.","Estás soltando cosas viejas para hacerle espacio a lo nuevo."],["2027 trae un hogar más tuyo: mudanza, remodelación o el rincón que siempre soñaste.","Este año tu casa se vuelve punto de encuentro: cenas, risas y mucha buena energía."]],c:["Ordena un cajón por semana: el caos de afuera también es el de adentro.","Compra flores sin motivo; tu casa (y tú) lo agradecen.","Arma tu rincón favorito y úsalo para soñar."]},
+frases:{e:"💌",n:"La Voz Interior",t:[["Te estás hablando más bonito y eso lo cambia todo.","Tu intuición está afinadísima: escúchala."],["Una idea que tienes en la cabeza ya está pidiendo salir.","Estás encontrando las palabras para algo que llevabas tiempo sintiendo."],["Este año te vas a creer tus propias frases, y se van a cumplir.","2027 te hace más segura de tu voz: dices lo que piensas y te escuchan."]],c:["Escribe tus metas a mano y déjalas a la vista.","Cuando dudes, pregúntate: ¿qué haría mi versión más valiente?","Repite tu mantra cada mañana frente al espejo (sí, aunque te dé risa)."]},
+fortuna:{e:"🎡",n:"La Rueda de la Fortuna",t:[["Estás en un momento de cambio, y viene para bien.","Las cosas están girando aunque no lo veas todavía."],["La suerte gira a tu favor: atenta a las coincidencias.","Algo que parecía un tropiezo se convierte en tu mejor oportunidad."],["Una sorpresa que no estaba en tu tablero se roba el año.","2027 trae giros felices: lo inesperado se convierte en lo mejor que te pasó."]],c:["Ábrete a lo que no planeaste: ahí está la magia.","Toma la oportunidad, aunque te tiemblen las piernas.","Confía en el timing de la vida."]},
+sol:{e:"☀️",n:"El Sol",t:[["Tu energía está prendida y contagia.","Estás en tu mejor momento de luz: optimista y llena de vida."],["Todo lo que tocas florece un poquito más.","Lo que siembras ahora va a dar frutos antes de lo que crees."],["El año viene luminoso: éxito, alegría y cero mala vibra.","2027 es tu año de brillar: los proyectos salen y la alegría se multiplica."]],c:["Comparte tu luz: tu alegría inspira a las demás.","Sal más al sol; literal y metafóricamente.","Agradece en voz alta lo bueno que te pasa."]},
+estrella:{e:"🌟",n:"La Estrella Fugaz",t:[["Pediste un deseo hace poco. El universo te escuchó.","Tienes la esperanza intacta, y eso es poderoso."],["Tus sueños están más cerca de lo que parece.","Algo que pediste se está alineando en silencio."],["Un deseo grande se cumple en 2027. Ve pensando cómo celebrarlo.","Este año lo que manifestaste empieza a materializarse, uno por uno."]],c:["Pide en grande: el universo no entiende de sueños chicos.","Mira el cielo de noche y vuelve a pedir tu deseo.","Cree antes de ver: esa es la regla."]}
+};
+const SIGNS=[
+{n:"Capricornio",s:"♑",el:"tierra",pl:"Saturno",d:[12,22],t:"eres ambiciosa, responsable y tienes una paciencia que mueve montañas",f:"tu constancia por fin se transforma en resultados visibles"},
+{n:"Acuario",s:"♒",el:"aire",pl:"Urano",d:[1,20],t:"eres original, libre y piensas distinto al resto (y eso es tu superpoder)",f:"tus ideas raras resultan ser las más brillantes"},
+{n:"Piscis",s:"♓",el:"agua",pl:"Neptuno",d:[2,19],t:"eres intuitiva, soñadora y sientes todo con una sensibilidad enorme",f:"tu intuición te guía directo a donde tienes que estar"},
+{n:"Aries",s:"♈",el:"fuego",pl:"Marte",d:[3,21],t:"eres valiente, directa y no le tienes miedo a empezar de cero",f:"te atreves a lo que antes dejabas para después"},
+{n:"Tauro",s:"♉",el:"tierra",pl:"Venus",d:[4,20],t:"eres leal, sensual y sabes disfrutar los placeres de la vida",f:"construyes la estabilidad y el disfrute que mereces"},
+{n:"Géminis",s:"♊",el:"aire",pl:"Mercurio",d:[5,21],t:"eres curiosa, conversadora y te adaptas a todo con una chispa única",f:"una conversación te abre una puerta inesperada"},
+{n:"Cáncer",s:"♋",el:"agua",pl:"la Luna",d:[6,21],t:"eres protectora, cariñosa y tu intuición casi nunca falla",f:"tu hogar y tu gente se vuelven tu mayor fuente de felicidad"},
+{n:"Leo",s:"♌",el:"fuego",pl:"el Sol",d:[7,23],t:"eres magnética, generosa y naciste para brillar",f:"te toca el escenario principal y lo vas a disfrutar"},
+{n:"Virgo",s:"♍",el:"tierra",pl:"Mercurio",d:[8,23],t:"eres detallista, práctica y tienes un corazón enorme escondido detrás del orden",f:"tus rutinas y tu dedicación te dan una recompensa grande"},
+{n:"Libra",s:"♎",el:"aire",pl:"Venus",d:[9,23],t:"eres encantadora, justa y buscas belleza y armonía en todo",f:"encuentras el equilibrio entre lo que das y lo que recibes"},
+{n:"Escorpio",s:"♏",el:"agua",pl:"Plutón",d:[10,23],t:"eres intensa, magnética y cuando quieres algo, lo consigues",f:"vives una transformación profunda que te deja más poderosa"},
+{n:"Sagitario",s:"♐",el:"fuego",pl:"Júpiter",d:[11,22],t:"eres aventurera, optimista y tu risa se escucha a lo lejos",f:"la aventura y la expansión te encuentran en cada esquina"}];
+const ELEM={fuego:["🔥","Tu elemento fuego le pone pasión y empuje a todo lo que pegaste en tu tablero.","El fuego te da la chispa para pasar de la idea a la acción sin pensarlo tanto."],tierra:["🌱","Tu elemento tierra te ayuda a aterrizar los sueños del tablero en pasos concretos.","La tierra te da paciencia: lo que construyas este año va a ser firme."],aire:["🌬️","Tu elemento aire llena tu tablero de ideas nuevas, conversaciones y conexiones.","El aire te da libertad: tus sueños se mueven rápido cuando los compartes."],agua:["🌊","Tu elemento agua hace que tu tablero sea profundamente emocional y verdadero.","El agua te da intuición: vas a sentir cuándo es el momento justo."]};
+const LIFE={1:"la líder nata: abres caminos y te gusta ir a la cabeza",2:"la conectora: tu don es unir personas y crear armonía",3:"la creativa: alegras cualquier lugar",4:"la constructora: haces que las cosas pasen con orden y esfuerzo",5:"la aventurera: necesitas libertad, cambios y experiencias nuevas",6:"la cuidadora: tu amor sostiene a los que te rodean",7:"la sabia: ves lo que otras no ven",8:"la poderosa: tienes imán para el éxito y la abundancia",9:"la soñadora: tu corazón es enorme",11:"la iluminada (número maestro): tu intuición es casi mágica",22:"la arquitecta (número maestro): puedes construir sueños enormes",33:"la maestra del amor (número maestro): inspiras a todas"};
+const CHINA=[["Rata","astuta y llena de recursos","las oportunidades te llegan por contactos"],["Buey","constante y confiable","tu esfuerzo recibe por fin el reconocimiento"],["Tigre","valiente y apasionada","te atreves a un cambio que te hace crecer"],["Conejo","dulce y diplomática","la Cabra es tu aliada: año de calma, amor y hogar"],["Dragón","carismática y poderosa","brillas en lo profesional con energía creativa"],["Serpiente","sabia y elegante","tu intuición te lleva a decisiones acertadas"],["Caballo","libre y energética","la Cabra es tu mejor aliada: año armonioso y feliz"],["Cabra","creativa y sensible","es TU año: momento de renacer y brillar"],["Mono","ingeniosa y divertida","tu creatividad abre puertas nuevas"],["Gallo","segura y detallista","tu talento para organizar te trae éxito"],["Perro","leal y protectora","encuentras tu lugar entre gente que te valora"],["Cerdo","generosa y alegre","la Cabra te quiere: año de disfrute y abundancia"]];
+const AURAS={rosa:["#ff7eb6","rosa","año de amor, ternura y mucho cariño propio"],rojo:["#e53950","roja","pasión, decisión y energía para ir por lo que quieres"],dorado:["#f5b942","dorada","abundancia, éxito y buena suerte en lo material"],verde:["#5fae7a","verde","crecimiento, salud y calma, un año para florecer"],azul:["#3fa9d9","azul","libertad, viajes y aire nuevo"],morado:["#a86bff","violeta","intuición y magia: lo que imaginas se materializa"],neutro:["#d9c6a5","beige","elegancia y equilibrio, un año ordenado y en paz"],oscuro:["#4a3a5a","nocturna","misterio y glamour: lo mejor pasa de noche 😉"]};
+const MONTHS=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+const MANTRAS=["Lo que es para mí, encuentra el camino.","Este año me elijo primero.","Estoy lista para todo lo bueno que viene.","Mi energía crea mi realidad.","Brillo sin pedir permiso.","Lo pedí, lo pegué y lo voy a vivir.","Merezco todo lo que sueño.","Mi año, mis reglas, mis amigas.","Confío en mi timing.","Soy un imán de cosas bonitas.","Voy lento, pero voy segura.","Lo mejor todavía no ha pasado."];
+const SUPER=["Atraer planes con un solo audio de WhatsApp","Encontrar pasajes baratos","Convertir cualquier lunes en panorama","Manifestar con una sola mirada","Que todo le quede bien","Hacer reír al grupo entero","Llegar justo cuando pasa lo bueno","Tener siempre la palabra exacta","Encontrar estacionamiento al tiro","Adivinar el chisme antes que nadie","Armar el mejor carrete en 10 minutos","Calmar a cualquiera con un abrazo"];
+const INTROS=["Las cartas fueron claras contigo, {n}.","{n}, el universo se tomó en serio tu tablero.","Hay mucha magia en tu lectura, {n}.","{n}, prepárate, porque tu 2027 viene con todo.","Pocas lecturas salen tan bonitas como la tuya, {n}.","{n}, tu tablero habló fuerte y claro."];
+const CLOSES=["El tablero ya hizo su parte; ahora te toca a ti (y a tus amigas) hacerlo realidad.","Guarda esta lectura y vuelve a mirarla en diciembre de 2027: te vas a sorprender.","Lo que pegaste no es casualidad: es un mapa. Y vas por buen camino.","Recuerda: las cartas muestran el camino, pero la que camina eres tú."];
+const COLORS={fuego:["#ff9a5a","#c2185b"],tierra:["#c9a76b","#6d8b74"],aire:["#9ad0f5","#a86bff"],agua:["#6fc3df","#3b4cca"]};
+
+const $=id=>document.getElementById(id);
+const st=$("stars");for(let i=0;i<55;i++){const s=document.createElement("div");s.className="star";const z=Math.random()*2+1;s.style.cssText=`width:${z}px;height:${z}px;left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*3}s`;st.appendChild(s)}
+
+const nameIn=$("name"),bday=$("bday"),nameChips=$("nameChips"),themeChips=$("themeChips"),go=$("go"),err=$("err");
+let board=null,selfie=null;const sel=new Set();
+FRIENDS.forEach(f=>{const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=f;b.addEventListener("click",()=>{nameIn.value=f;syncNames();check()});nameChips.appendChild(b)});
+function syncNames(){[...nameChips.children].forEach(c=>c.classList.toggle("on",c.textContent.toLowerCase()===nameIn.value.trim().toLowerCase()))}
+THEMES.forEach(([k,l])=>{const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=l;b.setAttribute("aria-pressed","false");b.addEventListener("click",()=>{sel.has(k)?sel.delete(k):sel.add(k);b.classList.toggle("on");b.setAttribute("aria-pressed",String(sel.has(k)))});themeChips.appendChild(b)});
+nameIn.addEventListener("input",()=>{syncNames();check()});bday.addEventListener("input",check);bday.addEventListener("change",check);
+
+function loadImg(file,cb){if(!file)return;if(!/^image\//.test(file.type)&&!/\.(heic|heif|jpe?g|png|webp)$/i.test(file.name)){err.textContent="Ese archivo no es una imagen 🙈";return}
+ const url=URL.createObjectURL(file);const i=new Image();
+ i.onload=()=>{const m=1400,s=Math.min(1,m/Math.max(i.width,i.height));const c=document.createElement("canvas");c.width=Math.round(i.width*s);c.height=Math.round(i.height*s);c.getContext("2d").drawImage(i,0,0,c.width,c.height);URL.revokeObjectURL(url);cb(c)};
+ i.onerror=()=>{err.textContent="No pude abrir esa foto. Prueba con otra o haz un pantallazo de ella 📸";URL.revokeObjectURL(url)};i.src=url}
+function bindDrop(inputId,dropId,setter){$(inputId).addEventListener("change",e=>{err.textContent="";const f=e.target.files&&e.target.files[0];loadImg(f,c=>{setter(c);const d=$(dropId);d.querySelector("img").src=c.toDataURL("image/jpeg",.8);d.classList.add("has");check()})})}
+bindDrop("fileB","dropB",c=>board=c);bindDrop("fileS","dropS",c=>selfie=c);
+function check(){go.disabled=!(nameIn.value.trim()&&board&&bday.value)}
+
+function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
+function rng(seed){let a=seed||1;return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+
+function astro(ds){const[y,m,d]=ds.split("-").map(Number);
+ const sg=SIGNS.find(s=>s.d[0]===m);const sign=d>=sg.d[1]?sg:SIGNS[(SIGNS.indexOf(sg)+11)%12];
+ let n=ds.replace(/\D/g,"").split("").reduce((a,b)=>a+ +b,0);while(n>9&&![11,22,33].includes(n))n=String(n).split("").reduce((a,b)=>a+ +b,0);
+ const cy=(m<2||(m===2&&d<4))?y-1:y;const animal=CHINA[((cy-4)%12+12)%12];
+ return{sign,life:n,animal,age:2027-y}}
+
+function analyze(){const c=document.createElement("canvas");c.width=c.height=60;const x=c.getContext("2d");x.drawImage(board,0,0,60,60);
+ const d=x.getImageData(0,0,60,60).data;const cnt={rosa:0,rojo:0,dorado:0,verde:0,azul:0,morado:0,neutro:0,oscuro:0};let sum=0;
+ for(let i=0;i<d.length;i+=4){const r=d[i]/255,g=d[i+1]/255,b=d[i+2]/255;sum=(sum+d[i]*3+d[i+1]*5+d[i+2]*7)%1e9;
+  const mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/2,dl=mx-mn;let h=0;const s=dl===0?0:dl/(1-Math.abs(2*l-1));
+  if(dl){if(mx===r)h=60*(((g-b)/dl)%6);else if(mx===g)h=60*((b-r)/dl+2);else h=60*((r-g)/dl+4)}if(h<0)h+=360;
+  if(l<.18){cnt.oscuro++;continue}if(s<.18){cnt.neutro++;continue}
+  if((h>=300&&h<345)||((h>=345||h<15)&&l>.6))cnt.rosa++;else if(h>=345||h<15)cnt.rojo++;else if(h<65)cnt.dorado++;else if(h<165)cnt.verde++;else if(h<255)cnt.azul++;else cnt.morado++;}
+ cnt.neutro*=.55;cnt.oscuro*=.6;return{rank:Object.entries(cnt).sort((a,b)=>b[1]-a[1]).map(e=>e[0]),seed:sum}}
+
+const LOAD=["Barajando las cartas...","Leyendo tus colores...","Consultando a las estrellas...","Calculando tu número de vida...","Conectando con tu energía..."];
+go.addEventListener("click",()=>{const name=nameIn.value.trim().replace(/\s+/g," ");if(!name||!board||!bday.value)return;
+ const yy=+bday.value.slice(0,4);if(yy<1950||yy>2015){err.textContent="Revisa tu fecha de nacimiento 🙈";return}
+ $("form").style.display="none";$("loading").style.display="block";window.scrollTo({top:0,behavior:"smooth"});
+ let k=0;const iv=setInterval(()=>{k=(k+1)%LOAD.length;$("loadtxt").textContent=LOAD[k]},700);
+ setTimeout(()=>{clearInterval(iv);$("loading").style.display="none";render(name)},3200)});
+
+let R=null;const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+function render(name){const a=analyze(),A=astro(bday.value);
+ const rand=rng(hash(name.toLowerCase()+bday.value+[...sel].sort().join())^a.seed);const pk=arr=>arr[Math.floor(rand()*arr.length)];
+ const sh=arr=>{const c=[...arr];for(let i=c.length-1;i>0;i--){const j=Math.floor(rand()*(i+1));[c[i],c[j]]=[c[j],c[i]]}return c};
+ const pool=[...sel],extra=["fortuna","sol","estrella"];let picks=sh(pool).slice(0,3);
+ const fill=sh(pool.length?extra:Object.keys(CARDS));while(picks.length<3)picks.push(fill.find(f=>!picks.includes(f)));
+ if(pool.length>=3&&rand()<.25)picks[Math.floor(rand()*3)]=sh(extra.filter(e=>!picks.includes(e)))[0];picks=sh(picks);
+ const variants=picks.map(()=>Math.floor(rand()*2)),tips=picks.map(p=>pk(CARDS[p].c));
+ const au=AURAS[a.rank[0]],au2=AURAS[a.rank[1]];const others=FRIENDS.filter(f=>f.toLowerCase()!==name.toLowerCase());
+ R={name,A,picks,variants,tips,au,au2,month:pk(MONTHS),num:Math.floor(rand()*27)+1,bff:pk(others),mantra:pk(MANTRAS),sup:pk(SUPER),intro:pk(INTROS).replace("{n}",name),close:pk(CLOSES),el2:Math.floor(rand()*2)+1};
+ $("hello").textContent=`${name}, esto dicen tus cartas 🔮`;
+ drawPortrait($("portrait"));
+ $("astro").innerHTML=`<div class="x"><small>Signo</small><b>${A.sign.s} ${A.sign.n}</b></div><div class="x"><small>Elemento</small><b>${ELEM[A.sign.el][0]} ${cap(A.sign.el)}</b></div><div class="x"><small>Número de vida</small><b>${A.life}</b></div><div class="x"><small>Animal chino</small><b>${A.animal[0]}</b></div>`;
+ $("sw").innerHTML=`<span style="background:${au[0]}"></span><span style="background:${au2[0]}"></span>`;
+ $("auraTxt").textContent=`Tu tablero tiene un aura ${au[1]} con toques ${au2[1]}: ${au[2]}.`;
+ const cw=$("cards");cw.innerHTML="";const rd=$("reading");rd.innerHTML="";let flipped=0;
+ picks.forEach((p,i)=>{const C=CARDS[p];const el=document.createElement("button");el.type="button";el.className="c";el.setAttribute("aria-label",`Dar vuelta la carta ${i+1}`);
+  el.innerHTML=`<div class="ci"><div class="b">🌙</div><div class="f"><div class="p">${POS[i]}</div><div class="e">${C.e}</div><div class="n">${C.n}</div></div></div>`;
+  el.addEventListener("click",()=>{if(el.classList.contains("flip"))return;el.classList.add("flip");flipped++;
+   const box=document.createElement("div");box.className="rd";box.style.order=i;
+   box.innerHTML=`<h3>${i+1}. ${POS[i]}: ${C.e} ${C.n}</h3><p>${C.t[i][variants[i]]}</p><p class="tip">✨ Consejo: ${tips[i]}</p>`;rd.appendChild(box);
+   if(flipped===3)setTimeout(finish,800)});cw.appendChild(el)});
+ $("result").style.display="block"}
+
+function finish(){const A=R.A,C=R.picks.map(p=>CARDS[p]);$("tap").style.display="none";
+ const p1=`${R.intro} Como buena ${A.sign.n} ${A.sign.s}, ${A.sign.t}. ${ELEM[A.sign.el][R.el2]} Tu planeta regente es ${A.sign.pl}, y para 2027 trae una promesa clara: ${A.sign.f}.`;
+ const p2=`Tus cartas cuentan una historia: partes desde ${C[0].n.toLowerCase()} ${C[0].e}, estás atravesando ${C[1].n.toLowerCase()} ${C[1].e} y vas directo hacia ${C[2].n.toLowerCase()} ${C[2].e}. Esa mezcla dice que este año no vas a quedarte quieta: lo que pegaste en tu tablero ya se está moviendo.`;
+ const p3=`Tu número de vida es el ${A.life}, el de ${LIFE[A.life]}. En el horóscopo chino eres ${A.animal[0]}, ${A.animal[1]}, y en 2027, año de la Cabra de Fuego, ${A.animal[2]}. Tu tablero, con su aura ${R.au[1]}, confirma la vibra: ${R.au[2]}.`;
+ const p4=`Tu mes clave es ${R.month}: anótalo, porque ahí puede pasar algo importante. Y no estás sola en esto: ${R.bff} va a ser tu cómplice del año. ${R.close}`;
+ $("longTxt").innerHTML=[p1,p2,p3,p4].map(t=>`<p>${t}</p>`).join("");
+ $("extras").innerHTML=`<div class="x"><small>Mes de la suerte</small><b>${R.month}</b></div><div class="x"><small>Número de la suerte</small><b>${R.num}</b></div><div class="x full"><small>Tu amiga cómplice del 2027</small><b>👯‍♀️ ${R.bff}</b></div><div class="x full"><small>Tu superpoder del año</small><b>${R.sup}</b></div>`;
+ $("mantra").textContent=`«${R.mantra}»`;
+ ["longPanel","extrasPanel","actions"].forEach(i=>$(i).classList.remove("hide"));if(navigator.share&&navigator.canShare)$("share").classList.remove("hide");
+ $("longPanel").scrollIntoView({behavior:"smooth",block:"start"})}
+
+function rr(x,X,Y,W,H,r){x.beginPath();x.moveTo(X+r,Y);x.arcTo(X+W,Y,X+W,Y+H,r);x.arcTo(X+W,Y+H,X,Y+H,r);x.arcTo(X,Y+H,X,Y,r);x.arcTo(X,Y,X+W,Y,r);x.closePath()}
+function wrap(x,t,cx,y,mw,lh){const w=t.split(" ");let l="",ys=y;for(const word of w){const tt=l?l+" "+word:word;if(x.measureText(tt).width>mw&&l){x.fillText(l,cx,ys);l=word;ys+=lh}else l=tt}x.fillText(l,cx,ys);return ys+lh}
+function drawPortrait(cv){const x=cv.getContext("2d"),W=600,H=990,A=R.A,main=CARDS[R.picks[2]],col=COLORS[A.sign.el];
+ x.clearRect(0,0,W,H);const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,"#2b1150");g.addColorStop(1,"#14082a");rr(x,0,0,W,H,30);x.fillStyle=g;x.fill();
+ x.strokeStyle="#f5c96a";x.lineWidth=8;rr(x,14,14,W-28,H-28,22);x.stroke();x.lineWidth=2;rr(x,30,30,W-60,H-60,16);x.stroke();
+ x.fillStyle="#f5c96a";x.textAlign="center";x.font="bold 40px Georgia,serif";x.fillText(ROMAN[Object.keys(CARDS).indexOf(R.picks[2])],W/2,88);
+ const px=60,py=110,pw=W-120,ph=620;x.save();rr(x,px,py,pw,ph,14);x.clip();
+ if(selfie){const s=Math.max(pw/selfie.width,ph/selfie.height);x.drawImage(selfie,px+(pw-selfie.width*s)/2,py+(ph-selfie.height*s)/2.6,selfie.width*s,selfie.height*s);
+  x.globalCompositeOperation="soft-light";const t=x.createLinearGradient(0,py,0,py+ph);t.addColorStop(0,col[0]);t.addColorStop(1,col[1]);x.fillStyle=t;x.fillRect(px,py,pw,ph);x.globalCompositeOperation="source-over";
+  const v=x.createRadialGradient(W/2,py+ph/2,ph*.3,W/2,py+ph/2,ph*.75);v.addColorStop(0,"rgba(0,0,0,0)");v.addColorStop(1,"rgba(20,8,42,.75)");x.fillStyle=v;x.fillRect(px,py,pw,ph);
+ }else{const t=x.createRadialGradient(W/2,py+ph/2,20,W/2,py+ph/2,ph*.7);t.addColorStop(0,col[0]);t.addColorStop(1,col[1]);x.fillStyle=t;x.fillRect(px,py,pw,ph);
+  x.strokeStyle="rgba(255,255,255,.25)";x.lineWidth=3;for(let i=0;i<24;i++){const an=i*Math.PI/12;x.beginPath();x.moveTo(W/2,py+ph/2);x.lineTo(W/2+Math.cos(an)*500,py+ph/2+Math.sin(an)*500);x.stroke()}
+  x.font="180px sans-serif";x.fillStyle="#fff";x.textBaseline="middle";x.fillText(main.e,W/2,py+ph/2);x.textBaseline="alphabetic"}
+ const sr=rng(hash(R.name));x.fillStyle="#fff";for(let i=0;i<40;i++){x.globalAlpha=sr()*.9;x.beginPath();x.arc(px+sr()*pw,py+sr()*ph*.4,sr()*2.4+.5,0,7);x.fill()}x.globalAlpha=1;x.restore();
+ x.strokeStyle="#f5c96a";x.lineWidth=4;rr(x,px,py,pw,ph,14);x.stroke();
+ x.font="44px sans-serif";x.fillText(A.sign.s,px+40,py+ph-25);x.fillText(main.e,px+pw-40,py+ph-25);
+ x.fillStyle="#f5c96a";x.font="bold 46px Georgia,serif";wrap(x,main.n.toUpperCase(),W/2,800,W-100,50);
+ x.fillStyle="#fff";x.font="italic 34px Georgia,serif";x.fillText(R.name,W/2,880);
+ x.fillStyle="#c4b2dc";x.font="22px sans-serif";x.fillText(`${A.sign.n} · ${cap(A.sign.el)} · Vida ${A.life} · ${A.animal[0]}`,W/2,925)}
+
+function story(){const c=document.createElement("canvas");c.width=1080;c.height=1920;const x=c.getContext("2d");
+ const g=x.createLinearGradient(0,0,1080,1920);g.addColorStop(0,"#2a0f4a");g.addColorStop(.6,"#1a0b2e");g.addColorStop(1,"#5a1640");x.fillStyle=g;x.fillRect(0,0,1080,1920);
+ const sr=rng(7);x.fillStyle="#fff";for(let i=0;i<90;i++){x.globalAlpha=sr()*.8;x.beginPath();x.arc(sr()*1080,sr()*1920,sr()*2.5+.5,0,7);x.fill()}x.globalAlpha=1;
+ x.textAlign="center";x.fillStyle="#f5c96a";x.font="bold 60px Georgia,serif";x.fillText("Tarot del Vision Board 2027",540,120);
+ const pc=document.createElement("canvas");pc.width=600;pc.height=990;drawPortrait(pc);x.drawImage(pc,70,170,420,693);
+ x.save();rr(x,530,170,480,693,26);x.clip();const s=Math.max(480/board.width,693/board.height);x.drawImage(board,530+(480-board.width*s)/2,170+(693-board.height*s)/2,board.width*s,board.height*s);x.restore();
+ x.strokeStyle="#f5c96a";x.lineWidth=5;rr(x,530,170,480,693,26);x.stroke();
+ const cw=290,ch=370,gap=35,cy=920;R.picks.forEach((p,i)=>{const C=CARDS[p],cx=(1080-(cw*3+gap*2))/2+i*(cw+gap);
+  const cg=x.createLinearGradient(cx,cy,cx,cy+ch);cg.addColorStop(0,"#fff6e3");cg.addColorStop(1,"#ffd9ea");x.fillStyle=cg;rr(x,cx,cy,cw,ch,24);x.fill();x.strokeStyle="#f5c96a";x.lineWidth=5;x.stroke();
+  x.fillStyle="#a0407a";x.font="bold 23px sans-serif";wrap(x,POS[i].toUpperCase(),cx+cw/2,cy+50,cw-30,29);
+  x.font="100px sans-serif";x.fillText(C.e,cx+cw/2,cy+215);x.fillStyle="#3a1a52";x.font="bold 32px Georgia,serif";wrap(x,C.n,cx+cw/2,cy+295,cw-30,38)});
+ x.fillStyle="#fff";x.font="34px sans-serif";x.fillText(`${R.A.sign.s} ${R.A.sign.n}  ·  Aura ${R.au[1]}  ·  N° ${R.num}`,540,1375);
+ x.fillText(`Mes de la suerte: ${R.month}  ·  Cómplice: ${R.bff}`,540,1430);
+ x.fillStyle="#ffd1e6";x.font="italic 30px Georgia,serif";wrap(x,CARDS[R.picks[2]].t[2][R.variants[2]],540,1510,900,42);
+ x.fillStyle="#f5c96a";x.font="italic bold 50px Georgia,serif";wrap(x,`«${R.mantra}»`,540,1720,900,62);
+ x.fillStyle="#c4b2dc";x.font="28px sans-serif";x.fillText("ISI · VALEM · VALEG · BARBI · LOLA · ELI · CONI · MAI",540,1870);return c}
+function toBlob(){return new Promise(r=>story().toBlob(r,"image/png"))}
+$("dl").addEventListener("click",async()=>{const b=await toBlob();const f=new File([b],`tarot-2027-${R.name.toLowerCase().replace(/[^a-z0-9]+/gi,"-")}.png`,{type:"image/png"});
+ if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]});return}catch(e){if(e.name==="AbortError")return}}
+ const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=f.name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)});
+$("share").addEventListener("click",async()=>{try{const b=await toBlob();const f=new File([b],"tarot-2027.png",{type:"image/png"});if(navigator.canShare({files:[f]}))await navigator.share({files:[f],title:"Mi Tarot 2027 🔮"})}catch(e){}});
+$("again").addEventListener("click",()=>{board=selfie=null;R=null;sel.clear();nameIn.value="";bday.value="";$("fileB").value="";$("fileS").value="";
+ ["dropB","dropS"].forEach(d=>$(d).classList.remove("has"));[...themeChips.children,...nameChips.children].forEach(c=>{c.classList.remove("on");c.setAttribute("aria-pressed","false")});
+ $("result").style.display="none";["longPanel","extrasPanel","actions","share"].forEach(i=>$(i).classList.add("hide"));$("tap").style.display="block";$("form").style.display="block";check();window.scrollTo({top:0,behavior:"smooth"})});
+})();
+</script>
+</body>
+</html>
